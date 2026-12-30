@@ -7,24 +7,31 @@
 
 ---
 
-
 <!-- Trang 5 của NT334_NHOM8_CTF(1).pdf -->
 
 DELETED FILE
 
 ![Minh chứng trang 5, ảnh 1](images/page-05-image-001.png)
 
+## Đề bài
+
 Challenge cung cấp tệp: ch39, sau đó kiểm tra định dạng
 
 ![Minh chứng trang 5, ảnh 2](images/page-05-image-002.png)
+
+## Các bước thực hiện
 
 Phát hiện ch39 là file tar, sau đó giải nén
 
 Sau đó thấy file usb.image, tiếp tục khôi phục tệp đã xóa:
 
+```bash
 foremost -i usb.image -o recovered
+```
 
+```bash
 find recovered -type f
+```
 
 ![Minh chứng trang 5, ảnh 3](images/page-05-image-003.png)
 
@@ -39,4 +46,4 @@ metadata bằng exiftool và tìm ra được Creator là Javier Turcot, theo đ
 
 ![Minh chứng trang 6, ảnh 4](images/page-06-image-004.png)
 
-Đáp án:  javier_turcot
+**Đáp án:**  javier_turcot

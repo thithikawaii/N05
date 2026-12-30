@@ -7,10 +7,9 @@
 
 ---
 
-
 <!-- Trang 31 của NT334_NHOM8_CTF(1).pdf -->
 
-Active Directory - GPO
+## Active Directory - GPO
 
 Challenge yêu cầu tìm mật khẩu của tài khoản administrator trong ảnh chụp lưu lượng mạng
 

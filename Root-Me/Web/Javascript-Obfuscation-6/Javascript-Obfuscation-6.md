@@ -7,10 +7,9 @@
 
 ---
 
-
 <!-- Trang 57 của NT334_NHOM8_CTF(1).pdf -->
 
-Javascript - Obfuscation 6
+## Javascript - Obfuscation 6
 
 ![Minh chứng trang 57, ảnh 1](images/page-57-image-001.png)
 

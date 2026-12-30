@@ -7,12 +7,13 @@
 
 ---
 
-
 <!-- Trang 6 của NT334_NHOM8_CTF(1).pdf -->
 
 TXT - George et Alfred
 
 ![Minh chứng trang 6, ảnh 1](images/page-06-image-001.png)
+
+## Phân tích
 
 File ch4.txt là một đoạn văn tiếng Pháp được trình bày như thư tình và thơ hồi đáp giữa
 
@@ -50,4 +51,4 @@ dòng cuối sẽ có được flag
 
 ![Minh chứng trang 8, ảnh 3](images/page-08-image-003.png)
 
-Flag:  cette nuit
+**Flag:**  cette nuit

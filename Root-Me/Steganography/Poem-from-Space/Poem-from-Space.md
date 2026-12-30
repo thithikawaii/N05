@@ -7,12 +7,13 @@
 
 ---
 
-
 <!-- Trang 13 của NT334_NHOM8_CTF(1).pdf -->
 
 Poem from Space
 
 ![Minh chứng trang 13, ảnh 1](images/page-13-image-001.png)
+
+## Phân tích
 
 File ch19.txt chứa nội dung bài thơ The Charge of the Light Brigade của Lord Alfred
 
@@ -35,10 +36,12 @@ rồi giữ lại ký tự xuống dòng để phân cách các dòng mã:
 
 <!-- Trang 14 của NT334_NHOM8_CTF(1).pdf -->
 
+```python
 ws_program = "\n".join(      line[len(line.rstrip(" \t")):]      for line in text.split("\n")  )
+```
 
 ![Minh chứng trang 14, ảnh 2](images/page-14-image-002.png)
 
 ![Minh chứng trang 14, ảnh 3](images/page-14-image-003.png)
 
-Flag:  RootMe{Wh1t3_Sp4c3}
+**Flag:**  RootMe{Wh1t3_Sp4c3}

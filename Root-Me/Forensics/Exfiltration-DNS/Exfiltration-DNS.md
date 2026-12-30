@@ -7,16 +7,19 @@
 
 ---
 
-
 <!-- Trang 43 của NT334_NHOM8_CTF(1).pdf -->
 
 Exfiltration DNS
 
 ![Minh chứng trang 43, ảnh 1](images/page-43-image-001.png)
 
+## Đề bài
+
 Challene yêu cầu tìm dữ liệu đã bị đánh cắp và gửi ra ngoài qua các truy vấn DNS.
 
 Challge cung cấp file pcap: ch21.pcap
+
+## Phân tích
 
 Sử dụng wireshark để phân tích:
 
@@ -77,8 +80,12 @@ Sau khi cắt dữ liệu từ vị trí này đến chunk IEND, ta thu được
 
 thước 6929 byte.
 
-Mở file ảnh: explorer.exe recovered.png
+Mở file ảnh:
+
+```text
+explorer.exe recovered.png
+```
 
 ![Minh chứng trang 46, ảnh 7](images/page-46-image-007.png)
 
-Đáp án:  FLAG{ExF1ltr4tion_15-s0_Bl4ck}
+**Đáp án:**  FLAG{ExF1ltr4tion_15-s0_Bl4ck}

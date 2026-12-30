@@ -7,10 +7,9 @@
 
 ---
 
-
 <!-- Trang 11 của NT334_NHOM8_CTF(1).pdf -->
 
-MasterKee
+## MasterKee
 
 ![Minh chứng trang 11, ảnh 1](images/page-11-image-001.png)
 

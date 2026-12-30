@@ -7,12 +7,13 @@
 
 ---
 
-
 <!-- Trang 8 của NT334_NHOM8_CTF(1).pdf -->
 
 Twitter Secret Messages
 
 ![Minh chứng trang 8, ảnh 1](images/page-08-image-001.png)
+
+## Phân tích
 
 Tweet trông như một câu tiếng Anh bình thường nhưng có một số chữ được thay bằng ký tự
 
@@ -81,4 +82,4 @@ liên tiếp, sau đó cắt từng block  bit rồi đổi sang bảng ký tự
 
 ![Minh chứng trang 9, ảnh 3](images/page-09-image-003.png)
 
-Flag:  grand central terminal
+**Flag:**  grand central terminal
