@@ -1,7 +1,6 @@
 # N05 — CTF Writeups
 
-Bộ sưu tập bài giải CTF của nhóm N05.
-
+Bài giải CTF của nhóm 5
 ## Thành viên
 
 | Họ và tên | MSSV |
@@ -36,11 +35,3 @@ Mỗi bài gồm hướng dẫn và hình ảnh minh chứng được chuyển t
 | 19 | [REvil GOLD SOUTHFIELD](CyberDefenders/REvil-GOLD-SOUTHFIELD/README.md) | Nhóm N05 |
 
 
-## Ghi chú
-
-- Tổng cộng **19 bài CTF**; các bài của thành viên khác trong báo cáo `NT334_NHOM8_CTF(1).pdf` không được đưa vào.
-- Hai file báo cáo REvil trùng nội dung được xử lý một lần.
-- Các ảnh được đặt trong thư mục `images/` của từng bài.
-- Nội dung chuyển từ PDF có thể có lỗi ngắt dòng hoặc định dạng; đối chiếu PDF gốc trước khi nộp.
-
-> Chỉ sử dụng writeup và dữ liệu minh chứng theo quy định môn học và điều khoản của nền tảng CTF.
